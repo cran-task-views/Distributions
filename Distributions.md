@@ -3,7 +3,7 @@ name: Distributions
 topic: Probability Distributions
 maintainer: Christophe Dutang, Patrice Kiener, Bruce J. Swihart
 email: dutangc@gmail.com
-version: 2026-08-29
+version: 2026-12-11
 source: https://github.com/cran-task-views/Distributions/
 ---
 
@@ -129,6 +129,8 @@ Extreme Value) in order to compute the log-likelihood for example.
   `r pkg("extraDistr")`.
 - *Borel-Tanner distribution:* provided in
   `r pkg("VGAM")`.
+- *Complex Triparametric Pearson Distribution* provided in 
+  `r pkg("zmctp")`.
 - *Delaporte distribution:* provided in
   `r pkg("gamlss.dist")` and
   `r pkg("Delaporte")`.
@@ -370,6 +372,8 @@ Extreme Value) in order to compute the log-likelihood for example.
   called abusively beta-rectangular distribution, parametrized by its
   probability mass and mean, standard deviation of the beta part
   or the overall distribution.
+  `r pkg("BetaDanish")` implements the four-parameter Beta-Danish distribution 
+  and its three-parameter Exponentiated version.
   
   
   ------------------------- -------------- -------------------  -----------------------
@@ -669,7 +673,7 @@ Extreme Value) in order to compute the log-likelihood for example.
   provides d, p, q, r functions for the truncated normal distribution
   and the zero-modified distribution.
   `r pkg("extraDistr")` provides the truncated normal.
-  `r pkg("LaplacesDemon")` provides d, p, q, r functions
+  `r pkg("LaplacesDemon")`, `r pkg("mhn")` provides d, p, q, r functions
   for the Half-normal distribution. 
   `r pkg("lmomco")` implements the generalized normal
   distribution. The Exponentially modified Gaussian is available in
@@ -864,6 +868,8 @@ Extreme Value) in order to compute the log-likelihood for example.
   `r pkg("sgt")`. `r pkg("LaplacesDemon")`
   provides the log-Laplace distribution.
   `r pkg("ExtendedLaplace")` provides the extended Laplace distribution.
+  `r pkg("wsgnstat")` provides the Two-Piece Exponential Power Distribution
+  and its wrapped version.
 - *LASSO distribution:* provided in
   `r pkg("LaplacesDemon")`.
 - *Lévy distribution:* provided in `r pkg("rmutil")`.
@@ -940,7 +946,7 @@ Extreme Value) in order to compute the log-likelihood for example.
 - *Mittag-Leffler distribution:* d, p, q, r functions provided in
   `r pkg("MittagLeffleR")`.
 - *Muth distribution:* provided in `r pkg("new.dist")`.
-- *Nakagami distribution:* provided in `r pkg("VGAM")`.
+- *Nakagami distribution:* provided in `r pkg("VGAM")`,  `r pkg("nakagami")`.
 - *Neutrosophic:* provided in `r pkg("ntsDists")`.
 - *Pareto distribution:* d, p, q, r functions are implemented in
   `r pkg("VGAM")` for the Pareto distribution type IV
@@ -1220,6 +1226,8 @@ Extreme Value) in order to compute the log-likelihood for example.
 
 - *Bivariate Pareto:* `r pkg("Bivariate.Pareto")` provides
   a random generator for the bivariate Pareto distribution.
+- *Bivariate Chen:* `r pkg("BvCh.Pareto")` provides
+  d, p, q, r for the bivariate Chen distribution.
 - *Multivariate beta distribution:*
   `r pkg("NonNorMvtDist")` provides d, p, q, r, s
   functions for inverted beta distribution.
@@ -1988,7 +1996,8 @@ convolution kernel density estimator implementations.
     `r pkg("EnvStats")`, `r pkg("ExtDist")`,  
     `r pkg("fitteR")`, `r pkg("joker")`, `r pkg("MLE")` also provide tools to fit 
     and to select among a limited number of probability distributions. 
-    `r pkg("flexsurv")` and `r pkg("msm")` provides a quantile function for a
+    `r pkg("FitVerse")` provides additional functionalities: ranking, automatic selection, return-level,
+    batch fitting. `r pkg("flexsurv")` and `r pkg("msm")` provides a quantile function for a
     generic distribution based on numerical computation based on a
     dichotomic search.
     `r pkg("reservr")` provides fitting procedures for censored and truncated 
