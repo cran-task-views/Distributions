@@ -1226,7 +1226,7 @@ Extreme Value) in order to compute the log-likelihood for example.
 
 - *Bivariate Pareto:* `r pkg("Bivariate.Pareto")` provides
   a random generator for the bivariate Pareto distribution.
-- *Bivariate Chen:* `r pkg("BvCh.Pareto")` provides
+- *Bivariate Chen:* `r pkg("BvCh")` provides
   d, p, q, r for the bivariate Chen distribution.
 - *Multivariate beta distribution:*
   `r pkg("NonNorMvtDist")` provides d, p, q, r, s
